@@ -3,6 +3,7 @@
 ### Comparison -  DNA and RNA
 The main difference between the two structures is that RNA is single-stranded.
 In addition, the base thymine is replaced by uracil and the sugar desoxyribose by ribose.
+
 ![grafik](https://user-images.githubusercontent.com/104674417/168033338-a56812b5-d14f-4568-8a01-78eca05b182b.png)
 
 ### Structure of the RNA
@@ -23,6 +24,7 @@ The condition for folding is the single stranded property of the RNA molecul.
 The complementary sections of the RNA form hydrogen bonds with each other, leading to base pairing.
 The base pairing takes place between adenine and uracil as well as between guanine and cytosine.
 Non-complementary sections remain single stranded.
+
 ![grafik](https://user-images.githubusercontent.com/104674417/168039146-fd554dc2-e06e-4138-89ee-a96133e4c5b2.png)
 
 ### Examples for folding
@@ -36,4 +38,5 @@ Possible foldings of RNA are:
 - two-stem junctions or coaxial stack
 - three-stem junction
 - four-stem junction
+
 ![grafik](https://user-images.githubusercontent.com/104674417/168039984-fc441f10-a39f-4bda-a8b9-a99f67e6e0d8.png)
