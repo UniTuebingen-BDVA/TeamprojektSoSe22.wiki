@@ -3,7 +3,7 @@
 As a game itself, a serious game can be played without its serious purpose and without any observable transfer effect supporting that purpose.
 
 ### General serious game structure
-
+![Spielzyklus](https://i.ibb.co/myMThC0/spielzyklus.png)\
 Playing a game means learning the game. The player needs time to understand the rules and boundaries of the game, and this process can be described as the following cycle: player behavior -> feedback -> motivation.
 Simple try-and-error can lead to frustration and confusion. While the learning process should be part of the game, the basic rules should be given out at the start, to be able to try them out in the game.
 This could occur through a tutorial or simple example beforehand, and tips while in the game.
