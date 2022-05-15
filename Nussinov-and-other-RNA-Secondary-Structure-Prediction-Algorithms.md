@@ -35,3 +35,5 @@ The recursion is then given by:
 
 <img width="653" alt="image" src="https://user-images.githubusercontent.com/94957441/168489032-bdb26545-d5bf-40e3-8131-a73892ed7bb5.png">
 
+<img width="670" alt="image" src="https://user-images.githubusercontent.com/94957441/168489222-a7d6bfe2-1c1b-4de5-9bb4-3c508a94712d.png">
+
