@@ -1,5 +1,5 @@
 # Nussinov
-### Overview
+## Overview
 * The Nussinov algorithm is a simple algorithm that calculates secondary structures that maximize the number of base pairs of an RNA. 
 * It's a dynamic programming algorithm.
 * It consists of 3 steps: 
@@ -11,4 +11,18 @@
 * Four cases are distinguished
 > ![10-Figure7-1](https://user-images.githubusercontent.com/94957441/168477648-b8dcfa58-8bda-4a3a-a254-e13e7997407a.png)
 
-### Initialisation
+## Initialisation
+For a sequence A = a1 . . . a_q, of length q, the matrix is initialized as follows:
+
+<img width="194" alt="image" src="https://user-images.githubusercontent.com/94957441/168487704-1134ed0a-c7ef-4105-9b83-7684cbe9b680.png">
+
+### Example
+For a given sequenz AUGAC:
+
+<img width="637" alt="image" src="https://user-images.githubusercontent.com/94957441/168488000-93e54ed6-7e39-4bcd-86ff-c162be1dcff4.png">
+
+## Recursion
+
+To score a base pare, one needs a scoring matrix or a common way is to give a canonical base pair the score 1 and everything else gets the score 0:
+
+<img width="278" alt="image" src="https://user-images.githubusercontent.com/94957441/168488216-f1241811-f120-4631-be1d-42a59a6e37af.png">
