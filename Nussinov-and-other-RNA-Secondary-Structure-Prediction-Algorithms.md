@@ -37,3 +37,8 @@ The recursion is then given by:
 
 <img width="670" alt="image" src="https://user-images.githubusercontent.com/94957441/168489222-a7d6bfe2-1c1b-4de5-9bb4-3c508a94712d.png">
 
+<img width="683" alt="image" src="https://user-images.githubusercontent.com/94957441/168489313-e70406aa-0ea7-413d-8fb5-a85ae7035f05.png">
+
+In the end it looks something like this:
+
+<img width="711" alt="image" src="https://user-images.githubusercontent.com/94957441/168489424-d4a49c07-1465-4a89-a02e-8ec5830ec798.png">
