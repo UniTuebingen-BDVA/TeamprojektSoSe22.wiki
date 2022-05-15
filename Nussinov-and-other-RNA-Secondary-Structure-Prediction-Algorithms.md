@@ -25,4 +25,5 @@ For a given sequenz AUGAC:
 
 To score a base pare, one needs a scoring matrix or a common way is to give a canonical base pair the score 1 and everything else gets the score 0:
 
-<img width="278" alt="image" src="https://user-images.githubusercontent.com/94957441/168488216-f1241811-f120-4631-be1d-42a59a6e37af.png">
+<img width="653" alt="image" src="https://user-images.githubusercontent.com/94957441/168489032-bdb26545-d5bf-40e3-8131-a73892ed7bb5.png">
+
