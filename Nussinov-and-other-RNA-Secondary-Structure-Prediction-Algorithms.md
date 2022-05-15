@@ -42,3 +42,14 @@ The recursion is then given by:
 In the end it looks something like this:
 
 <img width="711" alt="image" src="https://user-images.githubusercontent.com/94957441/168489424-d4a49c07-1465-4a89-a02e-8ec5830ec798.png">
+
+
+## Traceback
+
+* The Traceback starts in the top right corner.
+* To be able to backtrace the matrix properly it is important to remember which positions are generating the maximum score in one cell.
+
+### Example
+<img width="420" alt="image" src="https://user-images.githubusercontent.com/94957441/168494242-fd75708d-631d-4236-b22d-ea1a8b0f4e75.png">
+
+
