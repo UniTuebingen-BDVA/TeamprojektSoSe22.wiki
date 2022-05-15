@@ -1,5 +1,3 @@
-# Relevant Background Information on RNA Secondary Structures
-
 ### Comparison -  DNA and RNA
 The main difference between the two structures is that RNA is single-stranded.
 In addition, the base thymine is replaced by uracil and the sugar desoxyribose by ribose.
