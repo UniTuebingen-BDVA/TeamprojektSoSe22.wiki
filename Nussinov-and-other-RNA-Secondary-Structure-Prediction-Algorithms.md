@@ -56,3 +56,7 @@ In the end it looks something like this:
 > Also check out the website of Uni Freiburg, they made a useful tool to calculate secondary structures of RNA using the Nussinov algorithm:
 > https://rna.informatik.uni-freiburg.de/Teaching/index.jsp?toolName=Nussinov
 
+## Complexity
+
+* The worst-case perfomance of the algorithm is O(n³)
+* The worst-case space complexity is O(n²)
