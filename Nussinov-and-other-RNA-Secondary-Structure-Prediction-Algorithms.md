@@ -48,9 +48,11 @@ In the end it looks something like this:
 
 * The Traceback starts in the top right corner.
 * To be able to backtrace the matrix properly it is important to remember which positions are generating the maximum score in one cell. 
-> can be done similar like in the example above, better would be to fill in a seperate backtrace matrix.
+> can be done similar like in the example above, better would be to fill in a separate backtrace matrix.
 
 ### Example
 <img width="420" alt="image" src="https://user-images.githubusercontent.com/94957441/168494242-fd75708d-631d-4236-b22d-ea1a8b0f4e75.png">
 
+> Also check out the website of Uni Freiburg, they made a useful tool to calculate secondary structures of RNA using the Nussinov algorithm:
+> https://rna.informatik.uni-freiburg.de/Teaching/index.jsp?toolName=Nussinov
 
