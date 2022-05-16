@@ -60,3 +60,13 @@ In the end it looks something like this:
 
 * The worst-case perfomance of the algorithm is O(n³)
 * The worst-case space complexity is O(n²)
+# Other RNA Secondary Structure Prediction Algorithms
+## Zuker-Algorithm
+ One other algorithm for finding a optimal RNA secondary structure is the Zuker-Algorithm.
+Its very similar to the Nussinov-Algorithm except for some points.
+* The Zuker-Algorithm computes a optimal secondary structure, by using the minimal free energy under a given thermodynamic system.
+* The recursion is about finding the minimal free energy and producing a matrix out of it. 
+![image](https://user-images.githubusercontent.com/104798934/168641837-c1bc0463-ff26-46ea-bcbd-1faf6637dda4.png)
+
+Except for these two points the Zuker-Algorithm ist very similar to the Nussinov-algorithm. In terms of biological sense, it is better to use the Zuker-algorithm because it´s gives the user a more stable comparision of two secondary structures by using the minimal free energy method.
+
