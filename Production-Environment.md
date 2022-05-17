@@ -1,21 +1,24 @@
-<table>
-  <thead>
-    <tr>
-      <th>Spalte 1</th>
-      <th>Spalte 2</th>
-      <th>Spalte 3</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Inhalt</td>
-      <td>Inhalt</td>
-      <td>Inhalt</td>
-    </tr>
-    <tr>
-      <td>Inhalt</td>
-      <td>Inhalt</td>
-      <td>Inhalt</td>
-    </tr>
-  </tbody>
-</table>
+## IDE (Integrated Development Environment)
+![WvsV](https://user-images.githubusercontent.com/94981463/168872433-772a3294-a7d9-4082-accd-291a717f8e79.png)
+Both are good IDE's with their respective strengths and weaknesses (as shown above). Therefore the decision which IDE to use should be based on your personal preferences.
+
+## Git Client
+![KrakenvsDesktop](https://user-images.githubusercontent.com/94981463/168872426-5f9a9f59-c978-47de-8cfe-60c2a8840433.png)
+
+
+## Test Frameworks
+
+### MochaJS
+* Hosted on GitHub
+* Widely used 
+* Works with Angular, Vue and React 
+
+### Jest
+* Hosted on GitHub
+* No preconfiguration required
+* Works with Angular, Vue
+* Is designed for React
+* Maintained by Meta
+
+
+
