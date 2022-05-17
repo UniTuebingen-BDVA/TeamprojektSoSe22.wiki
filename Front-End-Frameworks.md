@@ -100,6 +100,16 @@ new Vue({
   }
 })
 </script>
+```
 
 More Information: [https://vuejs.org/guide/introduction.html#what-is-vue](https://vuejs.org/guide/introduction.html#what-is-vue)
-```
+
+## Vanilla TypeScript (no Framework)
+* superset of JavaScript (=compiles into JS, and can thus be used alongside vanilla JS)
+* Additional support for static types and OOP
+
+Pros:
+* easier to get into
+Cons:
+* lack of functionality compared to other frameworks
+
