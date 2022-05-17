@@ -22,10 +22,16 @@ This could occur through a tutorial or simple example beforehand, and tips while
 - Multiplayer collaborative exercise games are more motivating and engaging than single-player exercise games
 - Players want to compete with each other. Using scores for comparing can lead to more interest
 
+### Ideas for our serious Game
+- Stepper through the process of the matrix generation as an introduction Tutorial
+- Levels with step wise harder sequences
+- Scoreboard for players to compete 
+- Feedback and help options when the player is stuck
+
 ### More
 [An Overview of Serious Games](https://downloads.hindawi.com/journals/ijcgt/2014/358152.pdf)\
 [Didaktische Konzeption von Serious Games](https://www.researchgate.net/publication/242488777_Didaktische_Konzeption_von_Serious_Games_Zur_Verknupfung_von_Spiel_und_Lernangeboten/fulltext/57aadce508ae3765c3b6dc10/Didaktische-Konzeption-von-Serious-Games-Zur-Verknuepfung-von-Spiel-und-Lernangeboten.pdf?origin=publication_detail)\
-[Serious Games Evaluation](https://aalab.cs.uni-kl.de/gruppe/bockholt/PDFs/Emmerich_SeriousGamesEvaluation.pdf)
+[Serious Games Evaluation](https://aalab.cs.uni-kl.de/gruppe/bockholt/PDFs/Emmerich_SeriousGamesEvaluation.pdf)\
 [Planung, Entwicklung und Einsatz
 von Serious Games in der beruflichen
 Weiterbildung](https://erwachsenenbildung.at/magazin/22-44u45/21_ponsold.pdf)
