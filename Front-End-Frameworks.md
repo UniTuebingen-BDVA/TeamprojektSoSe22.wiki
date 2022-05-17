@@ -5,13 +5,13 @@ Angular is a complete rewrite of AngularJS, developed by Google. Unlike its pred
 
 Like most other frameworks, it is based on components, which are building blocks which can easily be rendered and changed based on user input. The HTML portion of any given component is called a template, which can accept any data, change it depending on directives, from their TypeScript Class, and render it, which can be dependent on optional CSS rules. With these, it is easy to reuse components to form a larger website. 
 
-Pro:
+### Pro:
 * Developed by Google -> unlikely that the support stops. But it’s irrelevant for us since we’re only writing a web app for this project and not for the next 10 years.
 * Many templates
 * Developed for using with TypeScript
 * Tons of default functionalities => less coding required on our side
 
-Cons:
+### Cons:
 * Steepest learning curve
 
 More information: [https://angular.io/guide/what-is-angular ](https://angular.io/guide/what-is-angular )
@@ -36,20 +36,22 @@ Like Angular, it is made up of components, which have props (static data) which 
 What distinguishes it the most from Angular is its (optional) use of JSX, an extension of JavaScript, which can be used to write HTML much cleaner than 
 It also uses a Virtual DOM, which significantly improves loading times. 
 
-General:
+### General:
 * Developed by Meta (formerly Facebook)
 * declarative
 * uses components for all functionality, that have props (static) and states (dynamic) information attached to them
 * uses a XML-like language named JSX for functionality (adds significant complexity, especially for newcomers)
 
-Pros:
+### Pros:
 * Most used Framework -> Lots of  help on Stack Overflow
 
-Cons:
+### Cons:
 * Steep learning curve
 * Bad Documentation
 
 More information: [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
+
+### Code Example:
 ```
 import React from 'react';
 import './App.css';
@@ -70,23 +72,23 @@ Just like the frameworks discussed above, Vue.js consists of reusable components
 
 Notable, Vue.js can be used in both their “Options API” or “Composition API” mode, with different, equivalent syntax, and supports JSX, and is thus adaptable based on the programmer’s previous experience. 
 
-General:
+### General:
 * based on certain aspects of AngularJS, but condensed and lightweight
 * more focused on JS, works with TS too
 * Two different styles, need to decide on one
 * Options API (beginner friendly, better if you’re used to OOP)
 * Composition API (less verbose, more flexible, more complex => better for larger projects)
 
-Pros:
+### Pros:
 * Best learning curve (easiest to get into)
 * Syntax is based on JS and HTML
 * Extremely lightweight (not a concern in this project, but useful beyond)
 
-Cons: 
+### Cons: 
 * Smaller Community since it’s the most recent of the 3
 * Only concerned with rendering the view layer (can be expanded with libraries) 
 
-Code Example:
+### Code Example:
 ```
 <div id="app">
   {{ message }}
@@ -108,8 +110,8 @@ More Information: [https://vuejs.org/guide/introduction.html#what-is-vue](https:
 * superset of JavaScript (=compiles into JS, and can thus be used alongside vanilla JS)
 * Additional support for static types and OOP
 
-Pros:
+### Pros:
 * easier to get into
-Cons:
+### Cons:
 * lack of functionality compared to other frameworks
 
