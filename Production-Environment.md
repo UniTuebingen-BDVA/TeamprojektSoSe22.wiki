@@ -4,7 +4,8 @@ Both are good IDE's with their respective strengths and weaknesses (as shown abo
 
 ## Git Client
 ![KrakenvsDesktop](https://user-images.githubusercontent.com/94981463/168872426-5f9a9f59-c978-47de-8cfe-60c2a8840433.png)
-
+In our opinion GitHub Desktop has the best design and a great overview. If you're using Linux there is unfortunately no official support for GitHub Desktop and GitKraken is a powerful alternative, which offers a great GUI and many features. 
+A Git client would support people who have never or not often used Git, however working directly on the console helps to understand the underlying concepts of Git. 
 
 ## Test Frameworks
 
