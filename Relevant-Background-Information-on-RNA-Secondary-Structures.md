@@ -38,3 +38,24 @@ Possible foldings of RNA are:
 - four-stem junction
 
 ![grafik](https://user-images.githubusercontent.com/104674417/168039984-fc441f10-a39f-4bda-a8b9-a99f67e6e0d8.png)
+
+### Example of RNA secondary structure
+
+
+<img src="https://user-images.githubusercontent.com/104128392/168917846-6c574fb4-faf6-401b-a2fa-c23f013ca7df.png" width="300"> 
+
+
+
+* Most of the nucleotides are embedded in helical structures
+* In this example there exist 4 classes of loops:
+    * H: hairpin- loops      
+    * I: internal loops
+    * B: bulges
+    * M: multi-loops  
+
+<img src="https://user-images.githubusercontent.com/104128392/168922593-d7e3f23b-2c75-4130-a42f-5ad453dfdd47.png" width="300">        
+
+
+
+
+ 
