@@ -5,14 +5,6 @@ Angular is a complete rewrite of AngularJS, developed by Google. Unlike its pred
 
 Like most other frameworks, it is based on components, which are building blocks which can easily be rendered and changed based on user input. The HTML portion of any given component is called a template, which can accept any data, change it depending on directives, from their TypeScript Class, and render it, which can be dependent on optional CSS rules. With these, it is easy to reuse components to form a larger website. 
 
-### Pro:
-* Developed by Google -> unlikely that the support stops. But it’s irrelevant for us since we’re only writing a web app for this project and not for the next 10 years.
-* Many templates
-* Developed for using with TypeScript
-* Tons of default functionalities => less coding required on our side
-
-### Cons:
-* Steepest learning curve
 
 More information: [https://angular.io/guide/what-is-angular ](https://angular.io/guide/what-is-angular )
 Code Example:
@@ -41,13 +33,6 @@ It also uses a Virtual DOM, which significantly improves loading times.
 * declarative
 * uses components for all functionality, that have props (static) and states (dynamic) information attached to them
 * uses a XML-like language named JSX for functionality (adds significant complexity, especially for newcomers)
-
-### Pros:
-* Most used Framework -> Lots of  help on Stack Overflow
-
-### Cons:
-* Steep learning curve
-* Bad Documentation
 
 More information: [https://reactjs.org/docs/getting-started.html](https://reactjs.org/docs/getting-started.html)
 
@@ -79,15 +64,6 @@ Notable, Vue.js can be used in both their “Options API” or “Composition AP
 * Options API (beginner friendly, better if you’re used to OOP)
 * Composition API (less verbose, more flexible, more complex => better for larger projects)
 
-### Pros:
-* Best learning curve (easiest to get into)
-* Syntax is based on JS and HTML
-* Extremely lightweight (not a concern in this project, but useful beyond)
-
-### Cons: 
-* Smaller Community since it’s the most recent of the 3
-* Only concerned with rendering the view layer (can be expanded with libraries) 
-
 ### Code Example:
 ```
 <div id="app">
@@ -109,9 +85,4 @@ More Information: [https://vuejs.org/guide/introduction.html#what-is-vue](https:
 ## Vanilla TypeScript (no Framework)
 * superset of JavaScript (=compiles into JS, and can thus be used alongside vanilla JS)
 * Additional support for static types and OOP
-
-### Pros:
-* easier to get into
-### Cons:
-* lack of functionality compared to other frameworks
 
