@@ -10,21 +10,21 @@ This could occur through a tutorial or simple example beforehand, and tips while
 
 ### Design patterns
 - A player should be able to start playing the game as soon as possible. This can be sped up by a tutorial, but if the introduction takes too long it can be counterproductive as well
-- An object that moves or changes is most likely interacted with. If we want the player to use something, a movement or color change is much better than a popup window, which would force the player to do something
 - Instant feedback helps the player learn the rules of the game and to identify mistakes
-- Offering challenges and a related evaluation increase the motivation and interest of the player, as well as a scoring system
-- As heaving a purpose beyond mere entertainment, the game has to be tested by users, ideally members from the target group\
+- An object that moves or changes is most likely interacted with. If we want the player to use something, a movement or color change is much better than a popup window, which would force the player to do something
+- Offering challenges and a related evaluation increases the motivation and interest of the player, as well as a scoring system
+- As having a purpose beyond mere entertainment, the game has to be tested by users, ideally members of the target group\
 -> In Fact, the process of game design and evaluation should be iterative
 
-### Important success factors
+### Some more ideas
 - Music helps motivate the player to exercise using the game
 - Avoid negative consequences in the game as a result of the player's low performance
 - Multiplayer collaborative exercise games are more motivating and engaging than single-player exercise games
 - Players want to compete with each other. Using scores for comparing can lead to more interest
 
 ### Ideas for our serious Game
-- Stepper through the process of the matrix generation as an introduction Tutorial
-- Levels with step wise harder sequences
+- Stepper through the process of the matrix generation as an introduction tutorial
+- Levels with stepwise harder sequences
 - Scoreboard for players to compete 
 - Feedback and help options when the player is stuck
 
