@@ -1,5 +1,5 @@
 # Concept
-### Playful application and improvement of the learned content about RNA Secondary Structure with Nussinov 
+**Playful application and improvement of the learned content about RNA Secondary Structure with Nussinov**
 * Different levels of difficulty selectable at beginning
   * Easy:
   * Medium:
