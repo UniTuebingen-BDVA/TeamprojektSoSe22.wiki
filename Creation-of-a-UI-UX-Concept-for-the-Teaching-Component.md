@@ -20,3 +20,6 @@
 # Prototype
 ![Prototype Teaching](https://user-images.githubusercontent.com/57258671/171064336-c3a89963-152b-49ce-b029-5345da00a9c4.jpg)
 
+# Landing-Page
+The Idea is to have one page where you get a little description what the website is about and from where you can get to the different offers.
+![Prototype Teaching](https://user-images.githubusercontent.com/94957441/171270966-589ea53a-2ca1-4e4a-9fa8-e2c820ebf8e8.png)
