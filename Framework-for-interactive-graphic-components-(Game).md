@@ -3,6 +3,7 @@
 d3.js has a very active community and many example codes, so it is easier to learn and use for newbies. There is already a package [forna](https://github.com/ViennaRNA/forna) for interactive RNA visualization. 
 
 ## [Apex Charts](https://apexcharts.com/)
+Apexcharts is a modern charting library to build interactive charts and visualizations. It is flexible and responsive for desktops, tablets and mobiles. An advantag for us that Apexcharts is integrated in Vue.
 
 
 ## [sigma.js](https://www.sigmajs.org/)
