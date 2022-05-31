@@ -2,7 +2,7 @@
 ## [D3.js](https://d3js.org/)
 d3.js has a very active community and many example codes, so it is easier to learn and use for newbies. There is already a package [forna](https://github.com/ViennaRNA/forna) for interactive RNA visualization. 
 
-## Apex Charts
+## [Apex Charts](https://apexcharts.com/)
 
 
 ## [sigma.js](https://www.sigmajs.org/)
