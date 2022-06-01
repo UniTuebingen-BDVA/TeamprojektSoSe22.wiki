@@ -22,4 +22,5 @@
 
 # Landing-Page
 The Idea is to have one page, where you get a little description what the website is about and from where you can get to the different offers.
-![Prototype Teaching](https://user-images.githubusercontent.com/94957441/171270966-589ea53a-2ca1-4e4a-9fa8-e2c820ebf8e8.png)
+![Prototype Teaching (2) (1)](https://user-images.githubusercontent.com/94957441/171383074-7d13734b-3109-4e15-aa38-b68274f14c3e.png)
+
