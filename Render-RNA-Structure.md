@@ -10,7 +10,7 @@ The component is highly customizable. These options are possible: <br>
 `:sequence='<String>'` Sets the sequence with length >=5 and <=150 <br>
 `:dot-bracket='<String>'` Sets the corresponding secondary structure <br>
 `:length=<Number>` Sets the length of a randomly chosen sequence, if no exact sequence is given. As the sequence, it should be >=5 and <=150 <br>
-While all combinations are possible, it is suggested to at least define `secondary-structure` and `sequence` OR `length. <br>
+While all combinations are possible, it is suggested to at least define `secondary-structure` and `sequence` OR `length`. <br>
 The component with no options at all should return a random sequence with length = 5 and no secondary structure.
 
 ## Example
