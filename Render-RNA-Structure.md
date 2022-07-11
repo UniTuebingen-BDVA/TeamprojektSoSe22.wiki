@@ -1,4 +1,4 @@
-The following container includes a zoomable RNA structure, computed from a random sequence of a given length and (if requested) one possible secondary structure.
+The following container includes a zoomable and draggable RNA structure, computed from a random sequence of a given length and (if requested) one possible secondary structure. <br>
 `import RNAStructure from '/RNAStructure.vue';` <br>
 `<RNAStructure :length=<Number> :secondary-structure=<Boolean>></RNAStructure>`. <br>
 Note that the length must be between 5 and 150, and the nodes are labeled with their name + index, for when the structure is not clearly visible. <br>
