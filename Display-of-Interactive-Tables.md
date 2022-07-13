@@ -5,5 +5,5 @@ The following component provides a pre-initialized clickable Nussinov table with
 `<Table sequence=’ACGUACG’></Table>`
 
 ## Example
-![NussinovTable](https://user-images.githubusercontent.com/94981463/178717623-a9dea75b-1f1d-4436-8f68-bbceca79eae3.png)
+![image](https://user-images.githubusercontent.com/94957441/178722906-0a682c99-bda5-4665-b7f9-2eaa0c0c835b.png)
 
