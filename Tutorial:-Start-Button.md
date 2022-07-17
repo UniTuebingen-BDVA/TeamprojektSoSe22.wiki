@@ -1,5 +1,5 @@
 The following component initializes a level or stepper: <br>
-`import StartButton from '/StartButton.vue` <br>
+`import StartButton from "/StartButton.vue"` <br>
 `<StartButton :length=<Number>></StartButton>` <br>
 When clicked, it will generate and display the initialized interactive table and the rendered RNA structure, with a random sequence of length `<Number>`.
 
