@@ -11,5 +11,6 @@ When clicked, it will generate and display the initialized interactive table and
 
 `<StartButton :length=10></StartButton>` could generate for example: <br>
 ![StartButtonUnclicked](https://user-images.githubusercontent.com/57258671/179368968-22eb5cf5-2a06-4062-a20e-278a2a8ef67f.jpg) <br>
-![StartButtonClicked](https://user-images.githubusercontent.com/57258671/179368972-7f05f1cc-304a-41de-bb51-301f34b241e6.jpg)
+![StartButtonClicked](https://user-images.githubusercontent.com/57258671/181232643-404fdfea-3953-4795-bfdc-f7842afb8a87.jpg)
+
 
