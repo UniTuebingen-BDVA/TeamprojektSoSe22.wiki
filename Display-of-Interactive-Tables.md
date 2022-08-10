@@ -14,6 +14,11 @@ To verify the Traceback, we check if two cells are sequential and part of the ov
 The user must click on 2 cells, which are then checked.
 To make this clear, the first cell is colored light blue when clicked.
 If the user clicks on the second cell and both cells belong to the traceback, both will be colored red.
+When only one solution exists (via nussinov.ts), then all traceback steps where case 3 occurs and the score is decremented by 1 are noted, and the traceback / user input phase is stopped when the number of those steps equals the maximum score.
+
+## Functionality: Finish Screen
+
+When the user input phase ends as previously described, the accordingly dot-bracket notation is computed (when using a multi-solution) or is constructed while the traceback phase is running (single-solution). Then, the RNAStructure component is reloaded (by changing the associated key), now containing the chosen dot-bracket notation and corresponding secondary structure. Additionally, a small text will display that the solution is correct, and user input will be prevented.
 
 ## Basic Example
 `import Table from  "./NussinovTable.vue";`   
