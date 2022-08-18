@@ -41,3 +41,14 @@ The traceback matrix, that created the solution: Traceback_obj.traceback_matrix
 The path of the traceback as tuples of consecutive positions: Traceback_obj.traceback_path  
 The secondary structure: Traceback_obj.secondary_structure  (in dot-bracket notation) 
 
+
+
+We updated the nussinov function to be able to calculate efficiently all optimal solutions.
+The old function got replaced by the new one but the class delivers all components as before, so there should not be any conflicts.
+
+There is a little change with the function call itself. 
+The calculate_nussinov function now has a second parameter set by default to false.
+This parameter determines if we calculate only one solution or all of them. 
+(With longer sequences the number of optimal solutions rises fast)
+
+
