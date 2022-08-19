@@ -66,15 +66,12 @@ The max score: nussinov.max_score
 The backtrace matrix: nussinov.backtrace  
 > Each cell consists of an array with all position variations that result in the cell's score.
 
-One secondary structure: nussinov.secondary_structure  (in dot-bracket notation)
+One secondary structure (in dot-bracket notation): nussinov.secondary_structure  
 
 All optimal solutions: nussinov.all_tracebacks
 > all_tracebacks consists of an array of Traceback objects (Traceback_obj)
 
 Traceback_obj has the following components:  
-The traceback matrix, that created the solution: Traceback_obj.traceback_matrix  
-> Each cell consists of an array with one position variation that result in the cell's score.  
-
 The path of the traceback as tuples of consecutive positions: Traceback_obj.traceback_path  
 The secondary structure: Traceback_obj.secondary_structure  (in dot-bracket notation) 
 
