@@ -36,5 +36,5 @@ The path of the traceback as tuples of consecutive positions: Traceback_obj.trac
 The secondary structure: Traceback_obj.secondary_structure  (in dot-bracket notation) 
 
 
-If you don't specify the second parameter, you get exactly the same output, just with only one Traceback_obj in the all_traceback array.
+If you don't specify the second parameter, you get exactly the same output, just with only one Traceback_obj in the all_traceback array.  
 `let nussinov = calculate_nussinov(sequence)`
