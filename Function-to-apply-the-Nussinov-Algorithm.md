@@ -16,7 +16,7 @@ The function gives one a class back.
 For example:  
 `let nussinov = calculate_nussinov(sequence, true)`   
 
-Elements one can get:  
+# The Nussinov Class has following the elements:  
 The sequence: nussinov.sequence  
 The length of the sequence: nussinov.length  
 The scoring matrix: nussinov.matrix  
@@ -27,10 +27,11 @@ The backtrace matrix: nussinov.backtrace
 
 One secondary structure (in dot-bracket notation): nussinov.secondary_structure  
 
+
 All optimal solutions: nussinov.all_tracebacks
 > all_tracebacks consists of an array of Traceback objects (Traceback_obj)
 
-Traceback_obj has the following components:  
+#Traceback_obj has the following components:  
 The path of the traceback as tuples of consecutive positions: Traceback_obj.traceback_path  
 The secondary structure: Traceback_obj.secondary_structure  (in dot-bracket notation) 
 
