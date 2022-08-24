@@ -18,7 +18,7 @@ When only one solution exists (via nussinov.ts), then all traceback steps where 
 
 ## Functionality: Helper
 
-During the traceback stage, all possible cells are highlighted for the user. The fourth case (Bifurcation) is represented by a gray gradient color scheme, with both possible cells having the same color. This helper is active by default, but can be deactivated by setting the helper prob to `false`.
+During the traceback stage, all possible cells are highlighted for the user. The fourth case (Bifurcation) is represented by a gray gradient color scheme, with both possible cells having the same color. This helper is active by default, but can be deactivated by setting the helper prob to `false` in the Start Button component.
 
 ## Functionality: Finish Screen
 
