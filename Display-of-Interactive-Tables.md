@@ -1,9 +1,9 @@
 # Overview
-The following component provides a pre-initialized clickable Nussinov table with **sequence** as header and zeros on the diagonals. The table also has an EventListener attached to edit cell entries.
+The following component provides a pre-initialized clickable Nussinov table with **sequence** as header and zeros on the diagonals. The table also has an EventListener attached to edit cell entries. Additionally, the chosen or generated structure will be rendered alongside the table, first as a primary structure, then as the user chosen secondary structure when traceback stage is done.
 
 ## Basic Usage
 `import Table from  "./NussinovTable.vue";`   
-`<Table sequence="<seq>"></Table>` where `<string>` is a valid RNA sequence, using the following chars as bases: "A", "U", "C", "G".  
+`<Table sequence="<seq>"></Table>` where `<string>` is a valid RNA sequence, using the following chars as bases: "A", "U", "C", "G".
 
 
 ## Functionality: Filling the matrix
