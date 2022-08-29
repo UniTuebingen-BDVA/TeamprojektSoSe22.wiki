@@ -10,6 +10,5 @@ Right now, updates have to be made manually, which means you can do by using `np
 * [Adding your SSH key to the ssh-agent](https://help.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent)
 * [Adding a new SSH key to your GitHub account](https://help.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account)
 
-Or you can ask Katja for it. :) <br>
-Some images doesn't work as intended, and we have no clue why.
+Or you can ask Katja for it. :)
     
